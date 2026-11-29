@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+  // GitHub Pages serves unknown SPA routes as this file. Preserve the route and
+  // send it back to the Vite entry point, where index.html restores it.
+  const base = '/github-music-player/';
+  const route = location.pathname.startsWith(base) ? location.pathname.slice(base.length) + location.search + location.hash : '';
+  location.replace(base + '?p=' + encodeURIComponent(route));
+</script></head><body></body></html>
